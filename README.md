@@ -1,45 +1,34 @@
-# Kicad ExternalLib
-<div id="top"></div>
+# KiCad External Library
 
-## Table of Contents
-1. [about](#about)
-2. [directory_construction](#directory_construction)
-3. [environment](#environment)
-4. [system_structure](#system_structure)
-5. [trouble_shooting](#trouble_shooting)
+Shared KiCad symbols, footprints and 3D models.
 
-# about
-symbol and footprint library foe kicad.
-<p align="right">(<a href="#top">Back to the top</a>)</p>
+## Directory structure
 
-## directory_construction
-<!-- use tree command -->
-- Conn
-- Diode
-- Espressif
-- IMU
-- Logic
-- Logo
-- Memory
-- Mouting
-- Switch
-<p align="right">(<a href="#top">Back to the top</a>)</p>
+- Conn: general connectors (pin headers, XT30, XT60, etc.)
+- Conn_Card: memory card connectors
+- USB: USB connectors
+- Diode: diodes
+- Sensor: sensor symbols and footprints
+- Logic: logic IC symbols
+- Logo: logos and source artwork
+- MCU/ESP: ESP chips, modules and development boards (other MCU families can be added under MCU)
+- MCU/RaspberryPi: Raspberry Pi board footprints
+- Converter: power converter modules
+- Mechanical: mounting holes and other mechanical PCB features
+- Package: reusable package footprints independent of device function
+- Switch: switches
 
-## environment
-put this folder at the same folder as Kicad Project folder.  
-KicadProjectName  
-    ├── KicadProjectName  
-         ├── KicadProjectName.pro  
-         ├── KicadProjectName.kicad_sch    
-         ├── KicadProjectName.kicad_pcb  
-    ├── KicadExternalLib  
+Each library uses a category-named `*.kicad_sym` file for symbols, a category-named `*.pretty/` directory for footprints, and `3d/` for local models, where applicable. Register the symbol and footprint libraries using their file/directory base names as nicknames (e.g. ESP, Package, Conn_Card). Draft footprints in `Conn/drafts/` are not registered.
 
-<p align="right">(<a href="#top">Back to the top</a>)</p>
+## Project layout
 
-## system_structure
-Each folder includes symbol library(.lib) and footprint library(.kicad_mod).
-<p align="right">(<a href="#top">Back to the top</a>)</p>
+```
+board/
+    KicadExternalLib/
+    EFLM_biped_control_board/
+        EFLM_biped_control_board.kicad_pro
+        EFLM_biped_control_board.kicad_sch
+        EFLM_biped_control_board.kicad_pcb
+```
 
-## trouble_shooting
-?
-<p align="right">(<a href="#top">Back to the top</a>)</p>
+Use project-relative library paths such as `${KIPRJMOD}/../KicadExternalLib/MCU/ESP/ESP.pretty`. Local 3D models also use paths relative to `${KIPRJMOD}`. KiCad standard-library models retain their KiCad environment-variable references.

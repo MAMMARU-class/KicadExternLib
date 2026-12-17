@@ -221,7 +221,7 @@
 		(uuid "86ccf36a-5ad4-42b9-b481-d58bf3c9530d")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/hibik/Documents/Robomech/HR/E-PIX/ExternalLib/Switch/SKRPACE010.stp"
+	(model "${KIPRJMOD}/../KicadExternalLib/Switch/3d/SKRPACE010.stp"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -232,7 +232,7 @@
 			(xyz -90 -0 -0)
 		)
 	)
-	(model "C:/Users/hibik/Documents/Robomech/HR/E-PIX/ExternalLib/Switch/3d/SKRPACE010.stp"
+	(model "${KIPRJMOD}/../KicadExternalLib/Switch/3d/SKRPACE010.stp"
 		(offset
 			(xyz 0 0 0)
 		)

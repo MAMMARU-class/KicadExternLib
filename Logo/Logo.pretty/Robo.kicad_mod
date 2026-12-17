@@ -1,4 +1,4 @@
-(footprint "LOGO" (version 20210606) (generator bitmap2component) (layer "F.Cu")
+(footprint "Robo" (version 20210606) (generator bitmap2component) (layer "F.Cu")
   (at 0 0)
 (attr board_only exclude_from_pos_files exclude_from_bom)
  (fp_text reference "G***" (at 0 0) (layer F.SilkS)
