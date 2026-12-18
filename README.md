@@ -8,7 +8,10 @@ Shared KiCad symbols, footprints and 3D models.
 - Conn_Card: memory card connectors
 - USB: USB connectors
 - Diode: diodes
-- Sensor: sensor symbols and footprints
+- Inductor: inductor footprints and local 3D models
+- Sensor: sensor symbols and footprints (including Adafruit 4692)
+- ADC: analog-to-digital converter symbols
+- Driver_FET: MOSFET gate driver symbols
 - Logic: logic IC symbols
 - Logo: logos and source artwork
 - MCU/ESP: ESP chips, modules and development boards (other MCU families can be added under MCU)

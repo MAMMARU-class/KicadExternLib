@@ -1,55 +1,398 @@
-(kicad_symbol_lib (version 20220914) (generator kicad_symbol_editor)
-  (symbol "BNO055" (in_bom yes) (on_board yes)
-    (property "Reference" "U" (at 0 0 0)
-      (effects (font (size 1.27 1.27)))
+(kicad_symbol_lib
+  (version 20220914)
+  (generator kicad_symbol_editor)
+  (symbol "BNO055"
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
     )
-    (property "Value" "" (at 0 0 0)
-      (effects (font (size 1.27 1.27)))
+    (property "Value" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
     )
-    (property "Footprint" "Sensor:BNO055" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
+    (property "Footprint" "Sensor:BNO055"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27)
+        )
+      )
     )
-    (property "Datasheet" "" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27)
+        )
+      )
     )
     (symbol "BNO055_0_1"
-      (rectangle (start -7.62 -1.27) (end 7.62 -11.43)
-        (stroke (width 0) (type default))
-        (fill (type none))
+      (rectangle
+        (start -7.62 -1.27)
+        (end 7.62 -11.43)
+        (stroke
+          (width 0)
+          (type default)
+        )
+        (fill
+          (type none)
+        )
       )
     )
     (symbol "BNO055_1_1"
-      (pin passive line (at -10.16 -2.54 0) (length 2.54)
-        (name "VIN" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
+      (pin passive line
+        (at -10.16 -2.54 0)
+        (length 2.54)
+        (name "VIN"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
       )
-      (pin passive line (at -10.16 -5.08 0) (length 2.54)
-        (name "GND" (effects (font (size 1.27 1.27))))
-        (number "2" (effects (font (size 1.27 1.27))))
+      (pin passive line
+        (at -10.16 -5.08 0)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
       )
-      (pin passive line (at -10.16 -7.62 0) (length 2.54)
-        (name "SDA/T" (effects (font (size 1.27 1.27))))
-        (number "3" (effects (font (size 1.27 1.27))))
+      (pin passive line
+        (at -10.16 -7.62 0)
+        (length 2.54)
+        (name "SDA/T"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
       )
-      (pin passive line (at -10.16 -10.16 0) (length 2.54)
-        (name "SCL/R" (effects (font (size 1.27 1.27))))
-        (number "4" (effects (font (size 1.27 1.27))))
+      (pin passive line
+        (at -10.16 -10.16 0)
+        (length 2.54)
+        (name "SCL/R"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
       )
-      (pin passive line (at 10.16 -2.54 180) (length 2.54)
-        (name "RESET" (effects (font (size 1.27 1.27))))
-        (number "5" (effects (font (size 1.27 1.27))))
+      (pin passive line
+        (at 10.16 -2.54 180)
+        (length 2.54)
+        (name "RESET"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
       )
-      (pin passive line (at 10.16 -5.08 180) (length 2.54)
-        (name "INT" (effects (font (size 1.27 1.27))))
-        (number "6" (effects (font (size 1.27 1.27))))
+      (pin passive line
+        (at 10.16 -5.08 180)
+        (length 2.54)
+        (name "INT"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
       )
-      (pin passive line (at 10.16 -7.62 180) (length 2.54)
-        (name "GND" (effects (font (size 1.27 1.27))))
-        (number "7" (effects (font (size 1.27 1.27))))
+      (pin passive line
+        (at 10.16 -7.62 180)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "7"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
       )
-      (pin passive line (at 10.16 -10.16 180) (length 2.54)
-        (name "VOUT" (effects (font (size 1.27 1.27))))
-        (number "8" (effects (font (size 1.27 1.27))))
+      (pin passive line
+        (at 10.16 -10.16 180)
+        (length 2.54)
+        (name "VOUT"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+        (number "8"
+          (effects
+            (font
+              (size 1.27 1.27)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Adafruit_4692"
+    (pin_names
+      (offset 1)
+    )
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0.0 14.2 0)
+      (effects
+        (font
+          (size 0.85 0.85)
+        )
+      )
+    )
+    (property "Value" "Adafruit_4692"
+      (at 0.0 15.7 0)
+      (effects
+        (font
+          (size 0.85 0.85)
+        )
+      )
+    )
+    (symbol "Adafruit_4692_0_1"
+      (rectangle
+        (start 0 12.7)
+        (end 22.86 -12.7)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Adafruit_4692_1_1"
+      (pin power_in line
+        (at 26.67 7.62 180)
+        (length 3.81)
+        (name "VIN"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "VIN"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin power_out line
+        (at 26.67 5.08 180)
+        (length 3.81)
+        (name "3Vo"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "3Vo"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at 26.67 2.54 180)
+        (length 3.81)
+        (name "GND"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "GND"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 2.54 0)
+        (length 3.81)
+        (name "SCK"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "SCK"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 0.0 0)
+        (length 3.81)
+        (name "SDI"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "SDI"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin tri_state line
+        (at -3.81 -2.54 0)
+        (length 3.81)
+        (name "SDO"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "SDO"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 -5.08 0)
+        (length 3.81)
+        (name "CS"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "CS"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at -3.81 -7.62 0)
+        (length 3.81)
+        (name "INT1"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "INT1"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at -3.81 -10.16 0)
+        (length 3.81)
+        (name "INT2"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "INT2"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
       )
     )
   )

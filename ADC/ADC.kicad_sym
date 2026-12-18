@@ -1,0 +1,330 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator "kicad_symbol_editor")
+  (symbol "MCP3208"
+    (pin_names
+      (offset 1)
+    )
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0.0 23.09 0)
+      (effects
+        (font
+          (size 0.85 0.85)
+        )
+      )
+    )
+    (property "Value" "MCP3208"
+      (at 0.0 24.59 0)
+      (effects
+        (font
+          (size 0.85 0.85)
+        )
+      )
+    )
+    (symbol "MCP3208_0_1"
+      (rectangle
+        (start 0 11.43)
+        (end 22.86 -11.43)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "MCP3208_1_1"
+      (pin input line
+        (at -3.81 8.89 0)
+        (length 3.81)
+        (name "CH0"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 6.35 0)
+        (length 3.81)
+        (name "CH1"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 3.81 0)
+        (length 3.81)
+        (name "CH2"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 1.27 0)
+        (length 3.81)
+        (name "CH3"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 -1.27 0)
+        (length 3.81)
+        (name "CH4"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "5"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 -3.81 0)
+        (length 3.81)
+        (name "CH5"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "6"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 -6.35 0)
+        (length 3.81)
+        (name "CH6"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "7"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 -8.89 0)
+        (length 3.81)
+        (name "CH7"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "8"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at 26.67 -8.89 180)
+        (length 3.81)
+        (name "DGND"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "9"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 26.67 -6.35 180)
+        (length 3.81)
+        (name "CS"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "10"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 26.67 -3.81 180)
+        (length 3.81)
+        (name "DIN"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "11"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin tri_state line
+        (at 26.67 -1.27 180)
+        (length 3.81)
+        (name "DOUT"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "12"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 26.67 1.27 180)
+        (length 3.81)
+        (name "CLK"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "13"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at 26.67 3.81 180)
+        (length 3.81)
+        (name "AGND"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "14"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at 26.67 6.35 180)
+        (length 3.81)
+        (name "VREF"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "15"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at 26.67 8.89 180)
+        (length 3.81)
+        (name "VDD"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "16"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+    )
+  )
+)

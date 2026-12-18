@@ -1,0 +1,384 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator "kicad_symbol_editor")
+  (symbol "TPS48111LQDGXRQ1"
+    (pin_names
+      (offset 1)
+    )
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0.0 26.9 0)
+      (effects
+        (font
+          (size 0.85 0.85)
+        )
+      )
+    )
+    (property "Value" "TPS48111LQDGXRQ1"
+      (at 0.0 28.4 0)
+      (effects
+        (font
+          (size 0.85 0.85)
+        )
+      )
+    )
+    (symbol "TPS48111LQDGXRQ1_0_1"
+      (rectangle
+        (start 0 13.97)
+        (end 22.86 -13.97)
+        (stroke
+          (width 0.254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "TPS48111LQDGXRQ1_1_1"
+      (pin input line
+        (at -3.81 11.43 0)
+        (length 3.81)
+        (name "EN/UVLO"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 8.89 0)
+        (length 3.81)
+        (name "INP_G"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 6.35 0)
+        (length 3.81)
+        (name "INP"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin open_collector line
+        (at -3.81 3.81 0)
+        (length 3.81)
+        (name "FLT_T"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin open_collector line
+        (at -3.81 1.27 0)
+        (length 3.81)
+        (name "FLT_I"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "5"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at -3.81 -1.27 0)
+        (length 3.81)
+        (name "GND"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "6"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -3.81 -3.81 0)
+        (length 3.81)
+        (name "IMON"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "7"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 -6.35 0)
+        (length 3.81)
+        (name "IWRN"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "8"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 -8.89 0)
+        (length 3.81)
+        (name "TMR"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "9"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -3.81 -11.43 0)
+        (length 3.81)
+        (name "DIODE"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "10"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at 26.67 -11.43 180)
+        (length 3.81)
+        (name "G_PRECHARGE"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "11"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 26.67 -8.89 180)
+        (length 3.81)
+        (name "BST"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "12"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 26.67 -6.35 180)
+        (length 3.81)
+        (name "SRC"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "13"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 26.67 -3.81 180)
+        (length 3.81)
+        (name "PD"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "14"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 26.67 -1.27 180)
+        (length 3.81)
+        (name "PU"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "15"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 26.67 3.81 180)
+        (length 3.81)
+        (name "CS-"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "17"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 26.67 6.35 180)
+        (length 3.81)
+        (name "CS+"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "18"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 26.67 8.89 180)
+        (length 3.81)
+        (name "ISCP"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "19"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at 26.67 11.43 180)
+        (length 3.81)
+        (name "VS"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+        (number "20"
+          (effects
+            (font
+              (size 0.85 0.85)
+            )
+          )
+        )
+      )
+    )
+  )
+)
